@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587952679236",
+    "project_id": "tienda-curso-flutter",
+    "storage_bucket": "tienda-curso-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587952679236:android:31556a93344f4847ee4f11",
+        "android_client_info": {
+          "package_name": "com.example.tienda_curso_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUHdSUB7JYOyDzO21a4AViAQYcjcUQ8EU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
